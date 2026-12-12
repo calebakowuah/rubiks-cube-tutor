@@ -46,4 +46,4 @@ Solving the Rubik's Cube is one of my favourite hobbies. I wanted to help friend
 
 ## Related project
 
-[3D Rubik's Cube Tutor](https://github.com/YOUR-USERNAME/rubiks-cube-3d): an interactive 3D cube that animates each move of an algorithm.
+[3D Rubik's Cube Tutor](https://github.com/calebakowuah/rubiks-cube-3d): an interactive 3D cube that animates each move of an algorithm.
